@@ -6,6 +6,16 @@ I will document features and instructions here as time permits.
 
 [[Getting Started]]
 
-[[The GUI]]
-
-[[Actions]]
+*[[The GUI]] 
+   * [[Title Bar]] 
+   * [[Menu Bar]] 
+      * [[File Menu]]
+      * [[Clip Menu]]
+   * [[Current Clip Box]] 
+   * [[Actions Box]] 
+   * Tabs 
+      * [[History Tab]] 
+      * [[Edit Actions Tab]]
+      * [[Fields Tab]] 
+      * [[Clip Details Tab]] 
+      * [[Settings Tab]] 

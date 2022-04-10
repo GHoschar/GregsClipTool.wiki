@@ -3,15 +3,11 @@
 
 Your display may differ depending on settings.
 
-* [[Title Bar]]
-
-* [[Menu Bar]]
-
-* [[Current Clip Box]]
-
-* [[Action Box]]
-
-* Tabs
+* [[Title Bar]] 
+* [[Menu Bar]] 
+* [[Current Clip Box]] 
+* [[Action Box]] 
+* Tabs 
    * [[History Tab]] 
    * [[Fields Tab]] 
    * [[Clip Details Tab]] 

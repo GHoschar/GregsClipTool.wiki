@@ -2,13 +2,14 @@
 ![Example of the Title Bar](https://github.com/GHoschar/GregsClipTool/blob/main/images/GUITitleBar.png)
 
 The title bar contains a few custom features:
-* The **Delim** indicator shows the current delimiter value for convenience.
+* The **Delim** indicator shows the current [[Delimiter]] value for convenience.
+   Alter the [[Delimiter]] in the [[Settings Tab]], or use an [[Action|Actions]] to change it.
 
 * The **Top** indicator/button displays:
    Click this button to toggle through the 3 available settings, or change it in the [[Settings Tab]]
    - ! if the GUI is set 'Always on top'
    - 👁️ (eye emoticon) if the GUI snaps to the top of all windows when the mouse enters the UI window or it receives focus.
-   - - (a dash) if the UI is set as a normal window and will fall under other windows
+   - -- (a dash) if the UI is set as a normal window and will fall under other windows
 
 * The **Collapse** indicator/button displays how/if the UI collapses when it loses mouse focus.
    Click this button to toggle through the 3 available settings, or change it in the [[Settings Tab]]

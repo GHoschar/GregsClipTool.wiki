@@ -4,7 +4,18 @@ The Current Clipboard Contents, also referred to as the Current Clip Box or Clip
 
 You can directly edit text in this box. When the ClipBox loses keyboard focus, it will update the clipboard with any changes that you have made. The easiest way to do that is to tap tab when you are done modifying it.
 
-### WARNING!
+## WARNING!
 Be careful about clipping private info when sharing your screen! Even if you clip from a password field that only shows *******, ClipTool will show it in plain text in the ClipBox. 
 * Minimize ClipTool, collapse it to the title bar, or move it to another screen. 
 * Make sure to Remove or Clear sensitive [[History|History Tab]] entries. 
+
+## Current Clipboard Contents Label
+![](https://github.com/GHoschar/GregsClipTool/blob/main/images/GUICCB-Whitespace-Indicator.png)
+The ClipBox label shows some metadata about the contents. You may hide this label in the [[Settings Tab]]
+* Lines: count of how many lines are in the clipboard 
+* Words: count of how many words are in the clipboard 
+* Characters: count of how many characters are in the clipboard 
+* White space trim indicator/button: 
+   Click the button to trim any white space characters from the beginning and end of the current clip. Also [[sanitizes|Sanitize Action]] the clip.
+   * __ (underscores on pink background) indicate that the the current clip has white space characters at the beginning or end
+   * ⎵ (bottom square bracket) indicates that there is NO white space at the beginning or end of the current clip 

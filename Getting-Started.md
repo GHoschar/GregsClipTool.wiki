@@ -11,7 +11,7 @@ _The three GregsClipTool files (.bat, .ps1, and .xaml) MUST be in the same folde
 This will open a PowerShell Console that hosts the application and provides information about the execution of tool and the Actions within it. 
 
 Closing the Console window immediately exits GregsClipTool. You can minimize this window to get it out of your way. 
-![The GregsClipTool console window](images/FreshConsole.png)
+![The GregsClipTool console window](https://github.com/GHoschar/GregsClipTool/blob/main/images/FreshConsole.png)
 
 The Console will take a few seconds to load settings and launch the GUI.
 

@@ -12,7 +12,7 @@ Your display may differ depending on settings.
 * [[Action Box]]
 
 * Tabs
- * [[History Tab]] 
- * [[Fields Tab]] 
- * [[Clip Details Tab]] 
- * [[Settings Tab]] 
+   * [[History Tab]] 
+   * [[Fields Tab]] 
+   * [[Clip Details Tab]] 
+   * [[Settings Tab]] 

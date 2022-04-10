@@ -12,13 +12,7 @@ Your display may differ depending on settings.
 * [[Action Box]]
 
 * Tabs
-
-  !(https://github.com/GHoschar/GregsClipTool/blob/main/images/GUITabs.png)
-
- * [[History Tab]]
-
- * [[Fields Tab]]
-
- * [[Clip Details Tab]]
-
- * [[Settings Tab]]
+ * [[History Tab]] 
+ * [[Fields Tab]] 
+ * [[Clip Details Tab]] 
+ * [[Settings Tab]] 

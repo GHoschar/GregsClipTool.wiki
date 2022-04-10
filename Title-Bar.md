@@ -1,5 +1,5 @@
 # Title Bar 
-![Title Bar](https://github.com/GHoschar/GregsClipTool/blob/main/images/GUITitleBar.png)
+![Example of the Title Bar](https://github.com/GHoschar/GregsClipTool/blob/main/images/GUITitleBar.png)
 
 The title bar contains a few custom features:
 * The **Delim** indicator shows the current delimiter value for convenience.

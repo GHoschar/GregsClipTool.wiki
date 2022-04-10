@@ -6,8 +6,6 @@ I will document features and instructions here as time permits.
 
 [[Getting Started]]
 
-[[Using the GUI]]
+[[The GUI]]
 
 [[Actions]]
-
-[[Loading Actions]]

@@ -6,7 +6,7 @@ I will document features and instructions here as time permits.
 
 [[Getting Started]]
 
-*[[The GUI]] 
+* [[The GUI]] 
    * [[Title Bar]] 
    * [[Menu Bar]] 
       * [[File Menu]]

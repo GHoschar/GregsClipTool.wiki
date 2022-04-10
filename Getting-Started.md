@@ -16,4 +16,4 @@ The Console will take a few seconds to load settings and launch the GUI.
 
 Experienced PowerShell users may optionally execute GregsClipTool.ps1 from PowerShell console or PowerShell ISE. This makes it easier to fiddle under the hood and test [[Actions]] or modifications.
 
-Next step: [[Using the GUI]]
+Next step: [[The GUI]]

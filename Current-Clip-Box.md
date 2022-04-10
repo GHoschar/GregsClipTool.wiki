@@ -4,7 +4,7 @@ The Current Clipboard Contents, also referred to as the Current Clip Box or Clip
 
 You can directly edit text in this box. When the ClipBox loses keyboard focus, it will update the clipboard with any changes that you have made. The easiest way to do that is to tap tab when you are done modifying it.
 
-## WARNING!
+### WARNING!
 Be careful about clipping private info when sharing your screen! Even if you clip from a password field that only shows *******, ClipTool will show it in plain text in the ClipBox. 
 * Minimize ClipTool, collapse it to the title bar, or move it to another screen. 
 * Make sure to Remove or Clear sensitive [[History|History Tab]] entries. 

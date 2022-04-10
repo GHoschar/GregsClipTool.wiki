@@ -5,6 +5,9 @@ Greg’s ClipTool is a Clipboard manager designed to improve workflow by transfo
 I will document features and instructions here as time permits.
 
 [[Getting Started]]
+
 [[Using the GUI]]
+
 [[Actions]]
+
 [[Loading Actions]]

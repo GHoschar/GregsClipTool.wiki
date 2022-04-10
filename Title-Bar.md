@@ -9,7 +9,7 @@ The title bar contains a few custom features:
    Click this button to toggle through the 3 available settings, or change it in the [[Settings Tab]] 
    - ! if the GUI is set 'Always on top' 
    - 👁️ (eye emoticon) if the GUI snaps to the top of all windows when the mouse enters the UI window or it receives focus. 
-   - -- (a dash) if the UI is set as a normal window and will fall under other windows 
+   - &minus; (a dash) if the UI is set as a normal window and will fall under other windows 
 
 * The **Collapse indicator/button** displays if and how the UI collapses when it loses mouse focus. 
    Click this button to toggle through the 3 available settings, or change it in the [[Settings Tab]] 

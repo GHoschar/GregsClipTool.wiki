@@ -1,4 +1,4 @@
-# The full interface 
+The full interface 
 ![The full user interface](https://github.com/GHoschar/GregsClipTool/blob/main/images/GUI.png)
 
 Your display may differ depending on settings.

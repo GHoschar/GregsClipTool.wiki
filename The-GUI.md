@@ -6,7 +6,7 @@ Your display may differ depending on settings.
 * [[Title Bar]] 
 * [[Menu Bar]] 
 * [[Current Clip Box]] 
-* [[Action Box]] 
+* [[Actions Box]] 
 * Tabs 
    * [[History Tab]] 
    * [[Fields Tab]] 

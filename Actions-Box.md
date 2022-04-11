@@ -2,6 +2,10 @@ The Actions box is the bottom left of the GUI. It contains buttons that perform 
 
 ![](https://github.com/GHoschar/GregsClipTool/blob/main/images/GUIActionBox.png)
 
+Drag & drop move indicator/button in the Actions label:
+* The Lock ( 🔒 )  indicates drag and drop is off.
+* The Key ( 🔑 ) indicates drag and drop is allowed.
+
 **Changes to actions do not be save automatically.** 
 To save action changes either: 
  * Use File Menu > Save Actions to save all actions to _DefaultActions.json_. 

@@ -59,7 +59,7 @@ Settings in textboxes will not change until you press Enter or exit the textbox.
 
 * Hide Fields Tab - If Checked, the [[Fields Tab]] will not display.
 
-* Hide Clip Details Tab - If checked, the Clip Details tab will not display. **This feature is still experimental and should remain off for best performance.**
+* Hide Clip Details Tab - If checked, the [[Clip Details Tab]] will not display. **This feature is still experimental and should remain off for best performance.**
 
 # Mouse Hover Settings Group
 

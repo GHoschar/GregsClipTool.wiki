@@ -23,7 +23,10 @@ Here you can modify the appearance of the button, the group it is in, or change 
 * **Script** – PowerShell code to execute when the Action is triggered.
 
 		WARNING!
-		Action scripts are executed under your credentials (unless overridden in the script code) and there is no check to be prevent unsafe code from being put in these scripts. Actions can do anything that PowerShell is capable of!
+		Action scripts are executed under your credentials (unless overridden in the script code) 
+		and there is no check to be prevent unsafe code from being put in these scripts. 
+		Actions can do anything that PowerShell is capable of!
+
 		The actions shipped with Greg’s ClipTool only manipulate the clipboard and the UI.
 
 		YOU ARE RESPONSIBLE FOR THE REPERCUSSIONS OF ACTION SCRIPTS YOU CREATE, MODIFY OR LOAD!
@@ -31,7 +34,7 @@ Here you can modify the appearance of the button, the group it is in, or change 
 # Edit Action Buttons
 * **Copy** - Create a copy of the Action you are editing.
 * **Accept** – Apply all changes and close the Edit Actions Tab.
-* **⌃**(up arrowhead) - Move the Action forward in the Action Group
+* **⌃** (up arrowhead) - Move the Action forward in the Action Group
 * **⌄** (down arrowhead) - Move the Action back in the Action Group
 * **Apply** – Apply all changes but leave the Edit Actions Tab open.
 * **Close** – Close the Edit Actions Tab without changing the Action.

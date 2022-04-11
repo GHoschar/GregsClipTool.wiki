@@ -18,3 +18,4 @@ Work in progress: I will document features and instructions here as time permits
       * [[Fields Tab]] 
       * [[Clip Details Tab]] 
       * [[Settings Tab]] 
+* [[Prepackaged Actions]]

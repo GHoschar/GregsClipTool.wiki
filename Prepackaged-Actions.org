@@ -1,0 +1,29 @@
+GregsClipTool ships with an assortment of Actions.
+To load additional Actions, use File Menu > Load Actions.
+
+		WARNING!
+		Action scripts are executed under your credentials (unless overridden in the script code) 
+		and there is no check to be prevent unsafe code from being put in these scripts. 
+		Actions can do anything that PowerShell is capable of!
+
+		The actions shipped with GregsClipTool only manipulate the clipboard and the UI.
+
+		YOU ARE RESPONSIBLE FOR THE REPERCUSSIONS OF ACTION SCRIPTS YOU CREATE, MODIFY OR LOAD!
+
+
+* [[Default Actions]] - 3 Actions available in the ClipTool group on the initial run of GregsClipTool. (Hardcoded to appear if no DefaultActions.json file is found)
+* [[Char Actions]] - Generate frequently used special characters or strings
+* [[ClipFont Actions]] - Manipulate the font of the ClipBox
+* [[Codecs Actions]] - Various transforms to encode or decode the current clip.
+* [[Common Actions]] - Actions for some of the most common transforms.  (common.json)
+* [[Date/Time Actions]] - Simple transforms for Date and Time
+* [[Delimiter Actions]] - Actions to quickly set the delimiter to common values, and an Action for the Clip Menu > Split on Delimiter.
+* [[Expanded ClipTool Actions]] - Shortens the default Action names and adds additional buttons to the ClipTool group. (cliptool.json)
+* [[Hash Actions]] - Various standard hash transforms.
+* [[Multiline Actions]] - Transforms for multiline clips.
+* [[Password Actions]] - Generate passwords or passphrases
+* [[Pick Actions]] - Used to pick values from a weighted list
+* [[Screen Actions]] - Quick fire screen capture
+* [[SendKeys Actions]] - Attempts to send keystrokes directly to other windows that may not allow traditional clipboard pasting. Does not always work as desired.
+* [[Template Actions]] - WIP Template actions that manipulate the current clip using values in the [[Fields Tab]]
+* [[User Prov Actions]] - The transform that started this project. Provided only as an example.

@@ -10,6 +10,7 @@ To load additional Actions, use File Menu > Load Actions.
 
 		YOU ARE RESPONSIBLE FOR THE REPERCUSSIONS OF ACTION SCRIPTS YOU CREATE, MODIFY OR LOAD!
 
+Actions distributed with GregsClipTool
 
 * [[Default Actions]] - 3 Actions available in the ClipTool group on the initial run of GregsClipTool. (Hardcoded to appear if no DefaultActions.json file is found)
 * [[Char Actions]] - Generate frequently used special characters or strings

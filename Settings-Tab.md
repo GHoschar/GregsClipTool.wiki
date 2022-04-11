@@ -29,10 +29,11 @@ Settings in textboxes will not change until you press Enter or exit the textbox.
 		* “1:r” = right side of screen 1
 		* “2:l” = left side of screen 2
 		* “3:50” = 50 pixels from the left side of screen 3
+
 	Y Position Special Values:
-   * B – Bottom of the screen
-   * C – Vertical center of the screen
-   * T – Top of the screen
+	* B – Bottom of the screen
+	* C – Vertical center of the screen
+	* T – Top of the screen
 
 * Window Size - The horizontal and vertical size of the window when expanded. Does not account for minimized or maximized status.
 

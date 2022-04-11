@@ -1,16 +1,7 @@
 GregsClipTool ships with an assortment of Actions.
 To load additional Actions, use File Menu > Load Actions.
 
-		WARNING!
-		Action scripts are executed under your credentials (unless overridden in the script code) 
-		and there is no check to be prevent unsafe code from being put in these scripts. 
-		Actions can do anything that PowerShell is capable of!
-
-		The actions shipped with GregsClipTool only manipulate the clipboard and the UI.
-
-		YOU ARE RESPONSIBLE FOR THE REPERCUSSIONS OF ACTION SCRIPTS YOU CREATE, MODIFY OR LOAD!
-
-Actions distributed with GregsClipTool
+Actions distributed with GregsClipTool:
 
 * [[Default Actions]] - 3 Actions available in the ClipTool group on the initial run of GregsClipTool. (Hardcoded to appear if no DefaultActions.json file is found)
 * [[Char Actions]] - Generate frequently used special characters or strings

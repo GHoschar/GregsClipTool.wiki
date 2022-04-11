@@ -2,9 +2,11 @@ The Actions box is the bottom left of the GUI. It contains buttons that perform 
 
 ![](https://github.com/GHoschar/GregsClipTool/blob/main/images/GUIActionBox.png)
 
-Drag & drop move indicator/button in the Actions label:
+Drag & drop move indicator:
 * The Lock ( 🔒 )  indicates drag and drop is off.
-* The Key ( 🔑 ) indicates drag and drop is allowed.
+* The Key ( 🔑 ) indicates drag and drop will move Action Buttons and Action Groups within the Actions Box.
+* Click the icon to toggle.
+
 
 **Changes to actions do not be save automatically.** 
 To save action changes either: 

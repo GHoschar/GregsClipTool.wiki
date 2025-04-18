@@ -1,15 +1,17 @@
-The full interface 
+# The full interface
+
+This is the default layout of GregsClipTool. Your display may vary depending on your saved settings or window state.
 
 ![The full user interface](https://github.com/GHoschar/GregsClipTool/blob/main/images/GUI.png)
 
-Your display may differ depending on settings.
+Use the links below to learn more about each part of the interface:
 
-* [[Title Bar]] 
-* [[Menu Bar]] 
-* [[Current Clip Box]] 
-* [[Actions Box]] 
-* Tabs 
-   * [[History Tab]] 
-   * [[Fields Tab]] 
-   * [[Clip Details Tab]] 
-   * [[Settings Tab]] 
+* [[Title Bar]]  
+* [[Menu Bar]]  
+* [[Current Clip Box]]  
+* [[Actions Box]]  
+* Tabs:
+   * [[History Tab]]  
+   * [[Fields Tab]]  
+   * [[Clip Details Tab]]  
+   * [[Settings Tab]]

@@ -1,11 +1,29 @@
-Actions related to the current ClipBox
-* Favorite – Save the text in the ClipBox as an Action Button. Clicking the action button will set the clipboard to that text.
-* Make Template - 
-* Sanitize – GregsClipTool does not show Rich Text formatting or any non-text data, but the clipboard may still store it may still have it. Clicking this button removes all formatting from the clipboard.
-* UPPERCASE – Convert the current clip to all uppercase.
-* lowercase – Convert the current clip to all lowercase.
-* Title Case – Convert the current clip to Title Case.
-* Trim – Trim all white space from the beginning and end of the current clip.
-* Split Lines – Split the current clip into multiple history entries on each line break.
-* Split on Delimiter – Split the current clip into multiple history entries on the current delimiter. See the Delimiter setting for more information.
-* Parse Template Values - 
+# Clip Menu
+
+The Clip menu includes tools for transforming and organizing the contents of the Current Clip Box.
+
+![GregsClipTool Clip Menu](https://github.com/GHoschar/GregsClipTool/blob/main/images/ClipMenu.png)
+
+* **Favorite** (Alt+F) – Saves the current ClipBox contents as a Favorite Action.  
+  Clicking this Action button will restore that exact text to the clipboard.
+
+* **Make Template** (Alt+M) – 🚧 _(Work in Progress)_  
+  Intended to save the ClipBox contents as a Template Action with fillable values.
+
+* **Sanitize** (Alt+S) – Removes any hidden formatting (e.g., Rich Text or metadata) that may still exist on the clipboard, even if not visible in GregsClipTool.
+
+* **UPPERCASE** (Alt+U) – Converts the entire clip to uppercase.
+
+* **lowercase** (Alt+L) – Converts the entire clip to lowercase.
+
+* **Title Case** (Alt+T) – Converts the entire clip to Title Case.
+
+* **Trim** (Alt+R) – Removes leading and trailing whitespace from the current clip.
+
+* **Split Lines** (Alt+P) – Breaks the current clip into individual history entries, one per line break.
+
+* **Split on Delimiter** – Breaks the current clip into separate history entries using the current delimiter.  
+  See the [[Settings Tab]] > **Delimiter** section for more information.
+
+* **Parse Template Values** (Alt+V) – 🚧 _(Work in Progress)_  
+  Will eventually allow dynamic population of Template Actions based on input patterns.

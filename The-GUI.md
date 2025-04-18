@@ -7,7 +7,9 @@ This is the default layout of GregsClipTool. Your display may vary depending on 
 Use the links below to learn more about each part of the interface:
 
 * [[Title Bar]]  
-* [[Menu Bar]]  
+* [[Menu Bar]] 
+   * [[File Menu]]
+   * [[Clip Menu]] 
 * [[Current Clip Box]]  
 * [[Actions Box]]  
 * Tabs:

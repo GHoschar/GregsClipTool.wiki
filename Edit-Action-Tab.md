@@ -1,7 +1,7 @@
 There are several ways to open Edit Action Tab:
 
 * Create a new blank Action with File Menu > New Action.
-* Create a [[Favorite|Favorites]] by any of the following methods:
+* Create a [Favorite](Default-Actions#favorite) by any of the following methods:
     * Clip Menu > Favorite
 	* Click Favorite in the ClipTool group within the [[Actions Box]].
 	* History context menu > Favorite Selected

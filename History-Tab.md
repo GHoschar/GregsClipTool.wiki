@@ -14,6 +14,6 @@ The History Tab records your clipboard history during the current session.
     * **Move Selected to End** – Moves selected entries to the bottom of the history list  
     * **Remove Selected** – Removes all selected entries from the history
 
-> ⚠️ _History is not saved across sessions._  
+⚠️ _History is not saved across sessions._  
 Each time GregsClipTool starts, the history will be empty.  
 Use the various **Favorite** features (Favorite action button, **Clip Menu > Favorite**, or **Favorite Selected**) and **Save Actions** to create persistent pastes.

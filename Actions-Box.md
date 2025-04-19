@@ -30,7 +30,7 @@ To load additional action sets later, use **File Menu > Load Actions**.
 * Hover to view its tooltip  
 * Create new buttons via [[File Menu]] → **New Action**  
 * Right-click a button for the context menu:
-   * **Edit Action** – Modify the button (see [[Editing Action Tab]])  
+   * **Edit Action** – Modify the button (see [[Edit Action Tab]])  
    * **Remove Action** – Delete the button (be careful not to remove one you still use!)
 
 See [[Actions]] for more info about specific built-in and custom buttons.

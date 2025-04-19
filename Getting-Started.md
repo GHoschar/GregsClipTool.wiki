@@ -7,7 +7,7 @@ You should have the following files:
 * `GregsClipTool.bat` — Batch file that executes the tool cleanly in its own PowerShell Console  
 * `GregsClipTool.ps1` — PowerShell script that is the core of the tool  
 * `GregsClipTool.xaml` — XAML file that defines the GUI of the tool  
-* `/actions` folder — Stores files for [[Actions]], which can be loaded into ClipTool to expand the tool’s capabilities.
+* `/actions` folder — Stores files for [[Actions|Actions Box]], which can be loaded into ClipTool to expand the tool’s capabilities.
 
 _The three GregsClipTool files (.bat, .ps1, and .xaml) **must** be in the same folder in order to execute correctly._
 
@@ -21,6 +21,6 @@ This will open a PowerShell Console that hosts the application and provides info
 
 The console may take a few seconds to load settings and launch the GUI.
 
-Experienced PowerShell users may optionally execute `GregsClipTool.ps1` from a PowerShell console or PowerShell ISE. This makes it easier to explore the tool internals and test [[Actions]] or modifications.
+Experienced PowerShell users may optionally execute `GregsClipTool.ps1` from a PowerShell console or PowerShell ISE. This makes it easier to explore the tool internals and test [[Actions|Actions Box]] or modifications.
 
 **Next step:** [[The GUI]]

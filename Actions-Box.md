@@ -11,7 +11,7 @@ This icon appears to the right of the Actions Box label. You can hide or display
 * 🔒 **Lock** – Drag and drop is disabled  
 * 🔑 **Key** – Drag and drop is enabled, allowing you to reorder buttons or move them between groups
 
-The [[Edit Actions]] dialog also allows you to move buttons between groups or adjust their order within a group.
+The [[Edit Action Tab]] dialog also allows you to move buttons between groups or adjust their order within a group.
 
 ### Saving Your Actions
 
@@ -30,7 +30,7 @@ To load additional action sets later, use **File Menu > Load Actions**.
 * Hover to view its tooltip  
 * Create new buttons via [[File Menu]] → **New Action**  
 * Right-click a button for the context menu:
-   * **Edit Action** – Modify the button (see [[Editing Actions]])  
+   * **Edit Action** – Modify the button (see [[Editing Action Tab]])  
    * **Remove Action** – Delete the button (be careful not to remove one you still use!)
 
 See [[Actions]] for more info about specific built-in and custom buttons.

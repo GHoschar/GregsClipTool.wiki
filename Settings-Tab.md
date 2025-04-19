@@ -8,7 +8,7 @@ Click on a group heading to expand or collapse the group.
 
 ## Copy Options Group
 
-* **Delimiter** – View and edit the delimiter here. See [[Delimiter]] for full details.  
+* **Delimiter** – View and edit the delimiter here. See also [[Delimiter Actions]].  
 * **Copy History entry on click** – If checked, clicking a history entry copies it to the clipboard. Otherwise, the entry is just selected.  
 * **Cut/Copy in Clip Box without overwrite** – Prevents overwriting the ClipBox when cutting or copying inside it. Useful for clipboard composition workflows.  
 * **Allow Action drag & drop reordering** – Enables drag-and-drop sorting of Actions and Action Groups in the [[Actions Box]].

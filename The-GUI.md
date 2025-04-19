@@ -14,6 +14,7 @@ Use the links below to learn more about each part of the interface:
 * [[Actions Box]]  
 * Tabs:
    * [[History Tab]]  
-   * [[Fields Tab]]  
+   * [[Fields Tab]]
+   * [[Edit Action Tab]]
    * [[Clip Details Tab]]  
    * [[Settings Tab]]

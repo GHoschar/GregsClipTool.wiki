@@ -33,7 +33,7 @@ To load additional action sets later, use **File Menu > Load Actions**.
    * **Edit Action** – Modify the button (see [[Edit Action Tab]])  
    * **Remove Action** – Delete the button (be careful not to remove one you still use!)
 
-See [[Actions]] for more info about specific built-in and custom buttons.
+See [[Prepackaged Actions]] for more info about specific built-in and custom buttons.
 
 ## Group Boxes
 

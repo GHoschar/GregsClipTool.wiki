@@ -1,35 +1,45 @@
-The Actions box is the bottom left of the GUI. It contains buttons that perform various actions when you click them, and collapsible group boxes that contain collections of buttons.
+The Actions box is located at the bottom left of the GUI. It contains buttons that perform various actions when clicked, organized into collapsible group boxes.
 
-![](https://github.com/GHoschar/GregsClipTool/blob/main/images/GUIActionBox.png)
+![Actions Box](https://github.com/GHoschar/GregsClipTool/blob/main/images/GUIActionBox.png)
 
-Drag & drop move indicator:
-* The Lock ( 🔒 )  indicates drag and drop is off.
-* The Key ( 🔑 ) indicates drag and drop will move Action Buttons and Action Groups within the Actions Box.
-* Click the icon to toggle.
+### Drag & Drop Move Indicator
 
+This icon appears to the right of the Actions Box label. You can hide or display the label in [[Settings Tab]] → Window → **Hide Action Label**.
 
-**Changes to actions do not be save automatically.** 
-To save action changes either: 
- * Use File Menu > Save Actions to save all actions to _DefaultActions.json_. 
- * Right click a group and select Export Group to save all the actions in that group. 
+**Click the icon to toggle between modes:**
 
-The _DefaultActions.json_ file loads automatically each time GregsClipTool launches. 
+* 🔒 **Lock** – Drag and drop is disabled  
+* 🔑 **Key** – Drag and drop is enabled, allowing you to reorder buttons or move them between groups
 
-To load additional actions, use File Menu > Load Actions.
+The [[Edit Actions]] dialog also allows you to move buttons between groups or adjust their order within a group.
+
+### Saving Your Actions
+
+**Changes to actions are not saved automatically.** To preserve your changes:
+
+* Use **File Menu > Save Actions** to save everything to `_DefaultActions.json_`  
+* Or right-click a group and select **Export Group** to save only that group
+
+The `_DefaultActions.json_` file is loaded automatically when GregsClipTool starts.
+
+To load additional action sets later, use **File Menu > Load Actions**.
 
 ## Action Buttons
- * Click a button to perform the action defined for the button.
- * Hover over a button to read the descriptive ToolTip.
- * Make new actions on the fly! (File Menu > New Action)
- * Right click an action button for a context menu
-    * Edit Action - allows you to modify the button. See [[Editing Actions]] for more information.
-    * Remove Action – removes the action from the action box. Be careful not to delete any button you might need later!
 
-Detailed information about specific action buttons is available in the [[Actions]] section.
+* Click a button to run its assigned action  
+* Hover to view its tooltip  
+* Create new buttons via [[File Menu]] → **New Action**  
+* Right-click a button for the context menu:
+   * **Edit Action** – Modify the button (see [[Editing Actions]])  
+   * **Remove Action** – Delete the button (be careful not to remove one you still use!)
+
+See [[Actions]] for more info about specific built-in and custom buttons.
 
 ## Group Boxes
- * Click on the header of a group box to expand or collapse it.
- * Right click a group box for a context menu
-    * Export Group – save the actions in the selected group
-    * Remove Group – remove the group from the actions box 
+
+* Click a group box header to expand or collapse it  
+* Right-click a group box for options:
+   * **Export Group** – Save all actions in this group  
+   * **Remove Group** – Delete the group and its actions
+
 ![The GregsClipTool Group Box: Expanded (left), Collapsed (middle) and with open Context Menu (right)](https://github.com/GHoschar/GregsClipTool/blob/main/images/GUIGroupBoxes.png)
